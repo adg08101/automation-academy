@@ -1,0 +1,42 @@
+{
+  "name": "qa-automation-academy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "From QA Fundamentals to Automation Architecture",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "nodemon server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "vitest run",
+    "test:api": "vitest run server/tests",
+    "test:unit": "vitest run tests",
+    "test:cypress": "echo \"Run Cypress locally with your preferred setup.\"",
+    "test:playwright": "echo \"Run Playwright locally with your preferred setup.\"",
+    "curriculum:generate": "node scripts/generate-manifest.js",
+    "curriculum:validate": "node scripts/validate-curriculum.js",
+    "prebuild": "npm run curriculum:generate"
+  },
+  "keywords": [
+    "qa",
+    "automation",
+    "academy",
+    "cypress",
+    "playwright"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "marked": "^14.1.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "nodemon": "^3.1.7",
+    "supertest": "^7.0.0",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "items": [
+    { "id": "cyp-01", "text": "I can explain Cypress command queue behavior.", "required": true },
+    { "id": "cyp-02", "text": "I can use retryable assertions instead of static waits.", "required": true },
+    { "id": "cyp-03", "text": "I can compare Cypress chainables to Playwright async/await.", "required": true },
+    { "id": "cyp-04", "text": "I can describe when to use cy.session.", "required": true }
+  ]
+}

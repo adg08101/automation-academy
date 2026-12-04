@@ -1,0 +1,9 @@
+{
+    "id":  "10-ci-cd",
+    "order":  10,
+    "title":  "CI/CD and DevOps for QA",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-cypress"
+                      ]
+}

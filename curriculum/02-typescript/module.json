@@ -1,0 +1,9 @@
+{
+    "id":  "02-typescript",
+    "order":  2,
+    "title":  "TypeScript for QA Engineers",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "01-fundamentals"
+                      ]
+}

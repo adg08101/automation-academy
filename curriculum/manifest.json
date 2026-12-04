@@ -1,0 +1,676 @@
+{
+  "loadedAt": "2026-12-04T14:25:02.706Z",
+  "stats": {
+    "moduleCount": 15,
+    "unitCount": 16,
+    "publishedUnitCount": 2,
+    "upcomingUnitCount": 14,
+    "exerciseCount": 2,
+    "assessmentQuestionCount": 10
+  },
+  "modules": [
+    {
+      "id": "01-fundamentals",
+      "order": 1,
+      "title": "QA Automation Fundamentals",
+      "status": "upcoming",
+      "prerequisites": [],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "02-typescript",
+      "order": 2,
+      "title": "TypeScript for QA Engineers",
+      "status": "upcoming",
+      "prerequisites": [
+        "01-fundamentals"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "03-asynchronous-programming",
+      "order": 3,
+      "title": "Asynchronous Programming for QA Engineers",
+      "status": "published",
+      "prerequisites": [
+        "02-typescript"
+      ],
+      "unitCount": 1,
+      "units": [
+        {
+          "id": "03-01",
+          "moduleId": "03-asynchronous-programming",
+          "title": "JavaScript Asynchronous Foundations for QA",
+          "description": "Master event loop fundamentals and map them to Cypress and Playwright execution models.",
+          "difficulty": "beginner",
+          "estimatedMinutes": 70,
+          "order": 1,
+          "status": "published",
+          "prerequisites": [
+            "02-typescript"
+          ],
+          "features": {
+            "examples": true,
+            "exercises": true,
+            "assessment": true,
+            "interviewQuestions": true,
+            "checklist": true,
+            "visualizations": true
+          },
+          "slug": "unit-01-javascript-async-foundations",
+          "paths": {
+            "root": "03-asynchronous-programming/unit-01-javascript-async-foundations",
+            "lesson": true,
+            "exercises": true,
+            "assessment": true,
+            "interview": true,
+            "checklist": true,
+            "references": true
+          },
+          "assessmentQuestionCount": 5
+        }
+      ]
+    },
+    {
+      "id": "04-cypress",
+      "order": 4,
+      "title": "Cypress Automation",
+      "status": "published",
+      "prerequisites": [
+        "03-asynchronous-programming"
+      ],
+      "unitCount": 15,
+      "units": [
+        {
+          "id": "04-01",
+          "moduleId": "04-cypress",
+          "title": "Cypress Fundamentals and Execution Model",
+          "description": "Understand Cypress architecture, command queue, chainables, retryability, and comparisons with Playwright async/await.",
+          "difficulty": "beginner",
+          "estimatedMinutes": 60,
+          "order": 1,
+          "status": "published",
+          "prerequisites": [
+            "03-asynchronous-programming"
+          ],
+          "features": {
+            "examples": true,
+            "exercises": true,
+            "assessment": true,
+            "interviewQuestions": true,
+            "checklist": true
+          },
+          "slug": "unit-01-fundamentals-execution-model",
+          "paths": {
+            "root": "04-cypress/unit-01-fundamentals-execution-model",
+            "lesson": true,
+            "exercises": true,
+            "assessment": true,
+            "interview": true,
+            "checklist": true,
+            "references": true
+          },
+          "assessmentQuestionCount": 5
+        },
+        {
+          "id": "04-02",
+          "moduleId": "04-cypress",
+          "title": "Installation and Environment Configuration",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 2,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-02-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-02-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-03",
+          "moduleId": "04-cypress",
+          "title": "Project Architecture",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 3,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-03-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-03-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-04",
+          "moduleId": "04-cypress",
+          "title": "Design Patterns and Page Object Model",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 4,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-04-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-04-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-05",
+          "moduleId": "04-cypress",
+          "title": "Locators and Selector Strategies",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 5,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-05-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-05-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-06",
+          "moduleId": "04-cypress",
+          "title": "Assertions and Retry-ability",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 6,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-06-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-06-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-07",
+          "moduleId": "04-cypress",
+          "title": "Fixtures and Test Data Management",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 7,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-07-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-07-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-08",
+          "moduleId": "04-cypress",
+          "title": "Authentication and Session Management",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 8,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-08-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-08-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-09",
+          "moduleId": "04-cypress",
+          "title": "Hooks and Test Lifecycle",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 9,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-09-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-09-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-10",
+          "moduleId": "04-cypress",
+          "title": "API Testing and Network Interception",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 10,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-10-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-10-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-11",
+          "moduleId": "04-cypress",
+          "title": "Multitab and Browser Limitations",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 11,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-11-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-11-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-12",
+          "moduleId": "04-cypress",
+          "title": "Parallel Execution",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 12,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-12-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-12-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-13",
+          "moduleId": "04-cypress",
+          "title": "Reporting and Debugging",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 13,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-13-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-13-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-14",
+          "moduleId": "04-cypress",
+          "title": "CI/CD Integration",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 14,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-14-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-14-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        },
+        {
+          "id": "04-15",
+          "moduleId": "04-cypress",
+          "title": "Real-World Cypress Automation Project",
+          "description": "Planned Cypress unit.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 45,
+          "order": 15,
+          "status": "upcoming",
+          "prerequisites": [
+            "04-01"
+          ],
+          "features": {
+            "examples": false,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-15-upcoming",
+          "paths": {
+            "root": "04-cypress/unit-15-upcoming",
+            "lesson": false,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        }
+      ]
+    },
+    {
+      "id": "05-playwright",
+      "order": 5,
+      "title": "Playwright Automation",
+      "status": "upcoming",
+      "prerequisites": [
+        "03-asynchronous-programming"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "06-framework-architecture",
+      "order": 6,
+      "title": "Automation Framework Architecture",
+      "status": "upcoming",
+      "prerequisites": [
+        "03-asynchronous-programming"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "07-design-patterns",
+      "order": 7,
+      "title": "Design Patterns and SOLID",
+      "status": "upcoming",
+      "prerequisites": [
+        "03-asynchronous-programming"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "08-api-testing",
+      "order": 8,
+      "title": "API Testing",
+      "status": "upcoming",
+      "prerequisites": [
+        "03-asynchronous-programming"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "09-database-testing",
+      "order": 9,
+      "title": "Database Testing and SQL",
+      "status": "upcoming",
+      "prerequisites": [
+        "01-fundamentals"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "10-ci-cd",
+      "order": 10,
+      "title": "CI/CD and DevOps for QA",
+      "status": "upcoming",
+      "prerequisites": [
+        "04-cypress"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "11-performance-testing",
+      "order": 11,
+      "title": "Performance Testing",
+      "status": "upcoming",
+      "prerequisites": [
+        "08-api-testing"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "12-accessibility-testing",
+      "order": 12,
+      "title": "Accessibility Testing",
+      "status": "upcoming",
+      "prerequisites": [
+        "01-fundamentals"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "13-ai-driven-testing",
+      "order": 13,
+      "title": "AI-Driven Testing and MCP",
+      "status": "upcoming",
+      "prerequisites": [
+        "03-asynchronous-programming"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "14-interview-preparation",
+      "order": 14,
+      "title": "Technical Interview Preparation",
+      "status": "upcoming",
+      "prerequisites": [
+        "04-cypress"
+      ],
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "id": "15-real-world-projects",
+      "order": 15,
+      "title": "Real-World Automation Projects",
+      "status": "upcoming",
+      "prerequisites": [
+        "04-cypress",
+        "05-playwright"
+      ],
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

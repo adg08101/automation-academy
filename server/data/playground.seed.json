@@ -1,0 +1,11 @@
+{
+  "customers": [
+    { "id": "c-100", "name": "Ana Green", "email": "ana@example.test", "status": "active", "country": "US" },
+    { "id": "c-101", "name": "Liam Stone", "email": "liam@example.test", "status": "inactive", "country": "CA" },
+    { "id": "c-102", "name": "Mina Cole", "email": "mina@example.test", "status": "active", "country": "UK" }
+  ],
+  "products": [
+    { "id": "p-200", "name": "Starter Plan", "price": 19 },
+    { "id": "p-201", "name": "Pro Plan", "price": 49 }
+  ]
+}

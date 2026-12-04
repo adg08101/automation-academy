@@ -1,0 +1,20 @@
+{
+    "id":  "04-02",
+    "moduleId":  "04-cypress",
+    "title":  "Installation and Environment Configuration",
+    "description":  "Planned Cypress unit.",
+    "difficulty":  "intermediate",
+    "estimatedMinutes":  45,
+    "order":  2,
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-01"
+                      ],
+    "features":  {
+                     "examples":  false,
+                     "exercises":  false,
+                     "assessment":  false,
+                     "interviewQuestions":  false,
+                     "checklist":  false
+                 }
+}

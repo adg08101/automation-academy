@@ -1,0 +1,9 @@
+{
+    "id":  "11-performance-testing",
+    "order":  11,
+    "title":  "Performance Testing",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "08-api-testing"
+                      ]
+}

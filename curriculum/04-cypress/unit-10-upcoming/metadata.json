@@ -1,0 +1,20 @@
+{
+    "id":  "04-10",
+    "moduleId":  "04-cypress",
+    "title":  "API Testing and Network Interception",
+    "description":  "Planned Cypress unit.",
+    "difficulty":  "intermediate",
+    "estimatedMinutes":  45,
+    "order":  10,
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-01"
+                      ],
+    "features":  {
+                     "examples":  false,
+                     "exercises":  false,
+                     "assessment":  false,
+                     "interviewQuestions":  false,
+                     "checklist":  false
+                 }
+}

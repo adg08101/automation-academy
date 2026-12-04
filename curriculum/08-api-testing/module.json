@@ -1,0 +1,9 @@
+{
+    "id":  "08-api-testing",
+    "order":  8,
+    "title":  "API Testing",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "03-asynchronous-programming"
+                      ]
+}

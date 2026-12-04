@@ -1,0 +1,18 @@
+{
+  "id": "04-01",
+  "moduleId": "04-cypress",
+  "title": "Cypress Fundamentals and Execution Model",
+  "description": "Understand Cypress architecture, command queue, chainables, retryability, and comparisons with Playwright async/await.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 60,
+  "order": 1,
+  "status": "published",
+  "prerequisites": ["03-asynchronous-programming"],
+  "features": {
+    "examples": true,
+    "exercises": true,
+    "assessment": true,
+    "interviewQuestions": true,
+    "checklist": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "03-01",
+  "moduleId": "03-asynchronous-programming",
+  "title": "JavaScript Asynchronous Foundations for QA",
+  "description": "Master event loop fundamentals and map them to Cypress and Playwright execution models.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 70,
+  "order": 1,
+  "status": "published",
+  "prerequisites": ["02-typescript"],
+  "features": {
+    "examples": true,
+    "exercises": true,
+    "assessment": true,
+    "interviewQuestions": true,
+    "checklist": true,
+    "visualizations": true
+  }
+}

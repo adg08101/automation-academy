@@ -1,0 +1,20 @@
+{
+    "id":  "04-08",
+    "moduleId":  "04-cypress",
+    "title":  "Authentication and Session Management",
+    "description":  "Planned Cypress unit.",
+    "difficulty":  "intermediate",
+    "estimatedMinutes":  45,
+    "order":  8,
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-01"
+                      ],
+    "features":  {
+                     "examples":  false,
+                     "exercises":  false,
+                     "assessment":  false,
+                     "interviewQuestions":  false,
+                     "checklist":  false
+                 }
+}

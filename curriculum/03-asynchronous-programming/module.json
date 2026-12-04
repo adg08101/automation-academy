@@ -1,0 +1,9 @@
+{
+    "id":  "03-asynchronous-programming",
+    "order":  3,
+    "title":  "Asynchronous Programming for QA Engineers",
+    "status":  "published",
+    "prerequisites":  [
+                          "02-typescript"
+                      ]
+}

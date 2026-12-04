@@ -1,0 +1,9 @@
+{
+    "id":  "13-ai-driven-testing",
+    "order":  13,
+    "title":  "AI-Driven Testing and MCP",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "03-asynchronous-programming"
+                      ]
+}

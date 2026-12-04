@@ -1,0 +1,72 @@
+{
+  "unitId": "03-01",
+  "passingScore": 80,
+  "questions": [
+    {
+      "id": "03-01-q01",
+      "type": "single-choice",
+      "difficulty": "beginner",
+      "question": "Which queue is drained before the next macrotask?",
+      "options": [
+        { "id": "a", "text": "Task queue" },
+        { "id": "b", "text": "Microtask queue" },
+        { "id": "c", "text": "Render queue" }
+      ],
+      "correctAnswers": ["b"],
+      "explanation": "Promise callbacks are microtasks and run before the next macrotask."
+    },
+    {
+      "id": "03-01-q02",
+      "type": "true-false",
+      "difficulty": "beginner",
+      "question": "Cypress `cy.*` commands should be treated as native Promises and awaited directly.",
+      "options": [
+        { "id": "true", "text": "True" },
+        { "id": "false", "text": "False" }
+      ],
+      "correctAnswers": ["false"],
+      "explanation": "Cypress commands are enqueued chainables, not native Promise objects."
+    },
+    {
+      "id": "03-01-q03",
+      "type": "multiple-choice",
+      "difficulty": "intermediate",
+      "question": "Which methods can run multiple async operations concurrently?",
+      "options": [
+        { "id": "a", "text": "Promise.all" },
+        { "id": "b", "text": "Promise.allSettled" },
+        { "id": "c", "text": "Array.forEach with await inside" }
+      ],
+      "correctAnswers": ["a", "b"],
+      "explanation": "`Promise.all` and `Promise.allSettled` coordinate concurrent Promise sets."
+    },
+    {
+      "id": "03-01-q04",
+      "type": "fill-blank",
+      "difficulty": "intermediate",
+      "question": "The Promise state before resolution or rejection is ____.",
+      "acceptedAnswers": ["pending"],
+      "normalization": { "trim": true, "lowercase": true },
+      "explanation": "A Promise starts in the pending state."
+    },
+    {
+      "id": "03-01-q05",
+      "type": "execution-order",
+      "difficulty": "advanced",
+      "question": "Order these events for a typical async flow.",
+      "items": [
+        "Synchronous code runs",
+        "Promise callback is queued as microtask",
+        "Current call stack becomes empty",
+        "Microtask queue is drained"
+      ],
+      "correctSequence": [
+        "Synchronous code runs",
+        "Promise callback is queued as microtask",
+        "Current call stack becomes empty",
+        "Microtask queue is drained"
+      ],
+      "explanation": "Microtasks run after current synchronous execution and before next macrotask."
+    }
+  ]
+}

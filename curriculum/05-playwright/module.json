@@ -1,0 +1,9 @@
+{
+    "id":  "05-playwright",
+    "order":  5,
+    "title":  "Playwright Automation",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "03-asynchronous-programming"
+                      ]
+}
