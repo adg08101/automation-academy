@@ -1,0 +1,20 @@
+{
+    "id":  "04-04",
+    "moduleId":  "04-cypress",
+    "title":  "Design Patterns and Page Object Model",
+    "description":  "Planned Cypress unit.",
+    "difficulty":  "intermediate",
+    "estimatedMinutes":  45,
+    "order":  4,
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-01"
+                      ],
+    "features":  {
+                     "examples":  false,
+                     "exercises":  false,
+                     "assessment":  false,
+                     "interviewQuestions":  false,
+                     "checklist":  false
+                 }
+}

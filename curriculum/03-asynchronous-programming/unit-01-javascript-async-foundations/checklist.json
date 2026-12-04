@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "items": [
+    { "id": "async-01", "text": "I can explain Event Loop and queue ordering.", "required": true },
+    { "id": "async-02", "text": "I can implement Promise.all and Promise.allSettled correctly.", "required": true },
+    { "id": "async-03", "text": "I avoid floating Promises and missing await.", "required": true },
+    { "id": "async-04", "text": "I can compare Cypress chainables with Playwright async/await.", "required": true }
+  ]
+}

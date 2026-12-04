@@ -1,0 +1,66 @@
+{
+  "unitId": "04-01",
+  "passingScore": 80,
+  "questions": [
+    {
+      "id": "04-01-q01",
+      "type": "single-choice",
+      "difficulty": "beginner",
+      "question": "How does Cypress primarily execute commands?",
+      "options": [
+        { "id": "a", "text": "Immediately in JavaScript call order" },
+        { "id": "b", "text": "Through a queued command chain" },
+        { "id": "c", "text": "Through Node worker threads" }
+      ],
+      "correctAnswers": ["b"],
+      "explanation": "Cypress queues commands and executes them later in a controlled chain."
+    },
+    {
+      "id": "04-01-q02",
+      "type": "multiple-choice",
+      "difficulty": "intermediate",
+      "question": "Which are recommended sync strategies in Cypress?",
+      "options": [
+        { "id": "a", "text": "Use network alias waits" },
+        { "id": "b", "text": "Use retryable assertions" },
+        { "id": "c", "text": "Use many fixed delays" }
+      ],
+      "correctAnswers": ["a", "b"],
+      "explanation": "Network aliases and retryable assertions are robust; fixed delays are brittle."
+    },
+    {
+      "id": "04-01-q03",
+      "type": "true-false",
+      "difficulty": "beginner",
+      "question": "In Playwright, test steps are usually awaited as native async operations.",
+      "options": [
+        { "id": "true", "text": "True" },
+        { "id": "false", "text": "False" }
+      ],
+      "correctAnswers": ["true"],
+      "explanation": "Playwright APIs are Promise-based and commonly used with async/await."
+    },
+    {
+      "id": "04-01-q04",
+      "type": "fill-blank",
+      "difficulty": "beginner",
+      "question": "Cypress commands return ______ objects rather than native Promises.",
+      "acceptedAnswers": ["chainable", "chainables"],
+      "normalization": { "trim": true, "lowercase": true },
+      "explanation": "Cypress uses chainable command objects backed by its queue."
+    },
+    {
+      "id": "04-01-q05",
+      "type": "practical-scenario",
+      "difficulty": "advanced",
+      "question": "A test is flaky after clicking Save because data updates late. Best first fix?",
+      "options": [
+        { "id": "a", "text": "Add cy.wait(5000)" },
+        { "id": "b", "text": "Intercept save API and wait for alias plus UI assertion" },
+        { "id": "c", "text": "Retry the full test 10 times" }
+      ],
+      "correctAnswers": ["b"],
+      "explanation": "Synchronize on real app signals: network completion and visible UI state."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+    "id":  "12-accessibility-testing",
+    "order":  12,
+    "title":  "Accessibility Testing",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "01-fundamentals"
+                      ]
+}

@@ -1,0 +1,9 @@
+{
+    "id":  "01-fundamentals",
+    "order":  1,
+    "title":  "QA Automation Fundamentals",
+    "status":  "upcoming",
+    "prerequisites":  [
+
+                      ]
+}

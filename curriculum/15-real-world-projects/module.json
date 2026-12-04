@@ -1,0 +1,10 @@
+{
+    "id":  "15-real-world-projects",
+    "order":  15,
+    "title":  "Real-World Automation Projects",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-cypress",
+                          "05-playwright"
+                      ]
+}

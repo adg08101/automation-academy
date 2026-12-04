@@ -1,0 +1,9 @@
+{
+    "id":  "07-design-patterns",
+    "order":  7,
+    "title":  "Design Patterns and SOLID",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "03-asynchronous-programming"
+                      ]
+}

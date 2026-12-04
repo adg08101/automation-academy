@@ -1,0 +1,9 @@
+{
+    "id":  "14-interview-preparation",
+    "order":  14,
+    "title":  "Technical Interview Preparation",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-cypress"
+                      ]
+}

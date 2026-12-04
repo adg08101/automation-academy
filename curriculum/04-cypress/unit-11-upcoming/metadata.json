@@ -1,0 +1,20 @@
+{
+    "id":  "04-11",
+    "moduleId":  "04-cypress",
+    "title":  "Multitab and Browser Limitations",
+    "description":  "Planned Cypress unit.",
+    "difficulty":  "intermediate",
+    "estimatedMinutes":  45,
+    "order":  11,
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "04-01"
+                      ],
+    "features":  {
+                     "examples":  false,
+                     "exercises":  false,
+                     "assessment":  false,
+                     "interviewQuestions":  false,
+                     "checklist":  false
+                 }
+}

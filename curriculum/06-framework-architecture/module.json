@@ -1,0 +1,9 @@
+{
+    "id":  "06-framework-architecture",
+    "order":  6,
+    "title":  "Automation Framework Architecture",
+    "status":  "upcoming",
+    "prerequisites":  [
+                          "03-asynchronous-programming"
+                      ]
+}
