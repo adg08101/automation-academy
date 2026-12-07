@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
 import {
   getModules,
@@ -32,5 +34,24 @@ describe("Curriculum Discovery", () => {
     const assessment = await getUnitAssessment("04-01");
     expect(Array.isArray(assessment.questions)).toBe(true);
     expect(assessment.questions.length).toBeGreaterThanOrEqual(5);
+  });
+
+  it("includes the Spark unit under database testing", async () => {
+    const unit = await getUnit("09-01");
+    expect(unit.moduleId).toBe("09-database-testing");
+    expect(unit.title).toContain("Spark Advanced Functions");
+    expect(unit.status).toBe("published");
+  });
+
+  it("keeps Spark notebook in the database testing module", () => {
+    const notebookPath = path.resolve(
+      process.cwd(),
+      "curriculum",
+      "09-database-testing",
+      "notebooks",
+      "3.+Fundamentos+de+Spark_Funciones+avanzadas.ipynb",
+    );
+
+    expect(existsSync(notebookPath)).toBe(true);
   });
 });
