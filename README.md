@@ -18,6 +18,7 @@ QA Automation Academy is an open-source learning platform that helps engineers p
 - Reusable assessment engine (client + server validation).
 - Async programming module introduced before Cypress.
 - First complete Cypress unit and planned units 02–15.
+- Spark advanced functions unit in `09-database-testing` backed by a practical notebook.
 - Interactive asynchronous visualizations (educational simulations).
 - Progress tracking with LocalStorage import/export.
 - Express playground API for automation practice.

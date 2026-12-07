@@ -1,9 +1,9 @@
 {
-  "loadedAt": "2026-12-04T14:25:02.706Z",
+  "loadedAt": "2026-12-07T16:33:50.424Z",
   "stats": {
     "moduleCount": 15,
-    "unitCount": 16,
-    "publishedUnitCount": 2,
+    "unitCount": 17,
+    "publishedUnitCount": 3,
     "upcomingUnitCount": 14,
     "exerciseCount": 2,
     "assessmentQuestionCount": 10
@@ -598,12 +598,45 @@
       "id": "09-database-testing",
       "order": 9,
       "title": "Database Testing and SQL",
-      "status": "upcoming",
+      "status": "published",
       "prerequisites": [
         "01-fundamentals"
       ],
-      "unitCount": 0,
-      "units": []
+      "unitCount": 1,
+      "units": [
+        {
+          "id": "09-01",
+          "moduleId": "09-database-testing",
+          "title": "Spark Advanced Functions for Data Processing QA",
+          "description": "Learn advanced Spark transformations, null handling, UDFs, partitioning, and catalog APIs for data-focused QA workflows.",
+          "difficulty": "intermediate",
+          "estimatedMinutes": 90,
+          "order": 1,
+          "status": "published",
+          "prerequisites": [
+            "01-fundamentals",
+            "02-typescript"
+          ],
+          "features": {
+            "examples": true,
+            "exercises": false,
+            "assessment": false,
+            "interviewQuestions": false,
+            "checklist": false
+          },
+          "slug": "unit-01-spark-advanced-functions",
+          "paths": {
+            "root": "09-database-testing/unit-01-spark-advanced-functions",
+            "lesson": true,
+            "exercises": false,
+            "assessment": false,
+            "interview": false,
+            "checklist": false,
+            "references": false
+          },
+          "assessmentQuestionCount": 0
+        }
+      ]
     },
     {
       "id": "10-ci-cd",

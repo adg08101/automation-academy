@@ -1,0 +1,18 @@
+{
+  "id": "09-01",
+  "moduleId": "09-database-testing",
+  "title": "Spark Advanced Functions for Data Processing QA",
+  "description": "Learn advanced Spark transformations, null handling, UDFs, partitioning, and catalog APIs for data-focused QA workflows.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 90,
+  "order": 1,
+  "status": "published",
+  "prerequisites": ["01-fundamentals", "02-typescript"],
+  "features": {
+    "examples": true,
+    "exercises": false,
+    "assessment": false,
+    "interviewQuestions": false,
+    "checklist": false
+  }
+}

@@ -2,7 +2,7 @@
     "id":  "09-database-testing",
     "order":  9,
     "title":  "Database Testing and SQL",
-    "status":  "upcoming",
+    "status":  "published",
     "prerequisites":  [
                           "01-fundamentals"
                       ]
